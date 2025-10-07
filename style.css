@@ -1,0 +1,137 @@
+body {
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  margin: 30px;
+  background-color: #f7f8fa;
+  color: #2d2d2d;
+  line-height: 1.6;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1e1e1e;
+  margin-bottom: 25px;
+}
+
+#filters {
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.filter-box {
+  position: relative;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filter-box input[type="text"] {
+  flex-grow: 1;
+}
+
+.filter-box span {
+  font-size: 18px;
+  color: #d33;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s ease;
+}
+
+.filter-box span:hover {
+  color: #b00;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 16px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #0078ff;
+  box-shadow: 0 0 0 3px rgba(0, 120, 255, 0.15);
+  outline: none;
+}
+
+.suggestions {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  right: 0;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+}
+
+.suggestions div {
+  padding: 8px 10px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.suggestions div:hover {
+  background-color: #f0f4f8;
+}
+
+#results {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* --- Mode sombre automatique --- */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #1e1f23;
+    color: #e0e0e0;
+  }
+
+  h1 {
+    color: #f0f0f0;
+  }
+
+  input[type="text"] {
+    background-color: #2a2b30;
+    border-color: #444;
+    color: #f0f0f0;
+  }
+
+  input[type="text"]:focus {
+    border-color: #3399ff;
+    box-shadow: 0 0 0 3px rgba(51, 153, 255, 0.25);
+  }
+
+  .filter-box span {
+    color: #ff6b6b;
+  }
+
+  .suggestions {
+    background-color: #2a2b30;
+    border-color: #444;
+  }
+
+  .suggestions div:hover {
+    background-color: #383a40;
+  }
+
+  #results {
+    background-color: #2a2b30;
+    border-color: #444;
+  }
+}
+
