@@ -17,7 +17,11 @@ const listesArmees = [
   },
   {
     nom: "The Shire (Armies of the Lord of the Rings)",
-    guerriers: [],
+    guerriers: [
+        "Hobbit Militia",
+        "Hobbit Archer",
+        "Hobbit Shirriff"
+      ],
     heros: [
         "Gandalf the Grey",
         "Bilbo Baggins, Ageing Hobbit",
@@ -28,7 +32,13 @@ const listesArmees = [
         "Meriadoc Brandybuck",
         "Peregrin Took",
         "Rosie Cotton",
-        "Lobelia Sackville-Baggins"
+        "Lobelia Sackville-Baggins",
+        "Fredegar 'Fatty' Bolger",
+        "Paladin Took, Thain of the Shire",
+        "Will Whitfoot, Mayor of Michel Delving",
+        "Folco Boffin",
+        "Farmer Tolman Cotton",
+        "Lotho Sackville-Baggins"
       ]
   },
   {
@@ -43,13 +53,16 @@ const listesArmees = [
         "Meriadoc Brandybuck",
         "Peregrin Took",
         "Bill the Pony",
-        "The Gatekeeper of Bree"
+        "The Gatekeeper of Bree",
+        "Tom Bombadil",
+        "Goldberry",
+        "Gildor Inglorion"
       ]
   },
   {
     nom: "Breaking of the Fellowship (Armies of the Lord of the Rings)",
     guerriers: [
-        "Lothlorien Warrior"
+        "Lothlórien Warrior"
       ],
     heros: [
         "Aragorn (Strider)",
@@ -68,7 +81,8 @@ const listesArmees = [
     guerriers: [
         "Warrior of Rohan",
         "Rider of Rohan",
-        "Rohan Royal Guard"
+        "Rohan Royal Guard",
+        "Rohan Outrider"
       ],
     heros: [
         "Théoden, King of Rohan",
@@ -77,14 +91,20 @@ const listesArmees = [
         "Hama, Captain of Rohan",
         "Gamling, Captain of Rohan",
         "Captain of Rohan",
-        "Éowyn, Shieldmaiden of Rohan"
+        "Éowyn, Shieldmaiden of Rohan",
+        "Déorwine, Chief of the King's Knights",
+        "Elfhelm, Captain of Rohan",
+        "Grimbold of Grimslade",
+        "Erkenbrand, Captain of Rohan",
+        "King's Huntsman"
       ]
   },
   {
     nom: "Road to Helm's Deep (Armies of the Lord of the Rings)",
     guerriers: [
         "Rider of Rohan",
-        "Rohan Royal Guard"
+        "Rohan Royal Guard",
+        "Rohan Outrider"
       ],
     heros: [
         "Théoden, King of Rohan",
@@ -113,7 +133,8 @@ const listesArmees = [
         "Captain of Rohan",
         "Galadhrim Captain",
         "Aldor, Rohan Archer",
-        "Haleth, son of Hama"
+        "Haleth, son of Hama",
+        "King's Huntsman"
       ]
   },
   {
@@ -138,7 +159,8 @@ const listesArmees = [
     heros: [
         "Éomer, Marshal of the Riddermark",
         "Gandalf the White",
-        "Captain of Rohan"
+        "Captain of Rohan",
+        "Erkenbrand, Captain of Rohan"
       ]
   },
   {
@@ -152,7 +174,9 @@ const listesArmees = [
         "Éomer, Marshal of the Riddermark",
         "Éowyn, Shieldmaiden of Rohan",
         "Gamling, Captain of Rohan",
-        "Captain of Rohan"
+        "Captain of Rohan",
+        "Déorwine, Chief of the King's Knights",
+        "Elfhelm, Captain of Rohan"
       ]
   },
   {
@@ -170,7 +194,8 @@ const listesArmees = [
         "Hera, Daughter of Helm",
         "Olwyn, Shieldmaiden of Rohan",
         "Captain of Rohan",
-        "Lief, Page of Helm"
+        "Lief, Page of Helm",
+        "King's Huntsman"
       ]
   },
   {
@@ -193,14 +218,20 @@ const listesArmees = [
         "Warrior of Minas Tirith",
         "Knight of Minas Tirith",
         "Citadel Guard",
-        "Guard of the Fountain Court"
+        "Guard of the Fountain Court",
+        "Gondor Avenger Bolt Thrower"
       ],
     heros: [
         "Denethor, Steward of Gondor",
         "Boromir, Captain of the White Tower",
         "Faramir, Captain of Gondor",
         "Irolas, Captain of the Guard",
-        "Captain of Minas Tirith"
+        "Captain of Minas Tirith",
+        "Húrin the Tall, Warden of the Keys",
+        "Ingold, Warden of the Rammas Echor",
+        "Beregond, Guard of the Citadel",
+        "Knight of the White Tower",
+        "Cirion, Lieutenant of Amon Barad"
       ]
   },
   {
@@ -218,7 +249,9 @@ const listesArmees = [
         "Captain of Minas Tirith",
         "Frodo Baggins",
         "Samwise Gamgee",
-        "Smeagol"
+        "Smeagol",
+        "Anborn, Ranger of Ithilien",
+        "Mablung, Ranger of Ithilien"
       ]
   },
   {
@@ -242,13 +275,17 @@ const listesArmees = [
         "Warrior of Minas Tirith",
         "Knight of Minas Tirith",
         "Citadel Guard",
-        "Gondor Battlecry Trebuchet"
+        "Gondor Battlecry Trebuchet",
+        "Gondor Avenger Bolt Thrower"
       ],
     heros: [
         "Gandalf the White",
         "Irolas, Captain of the Guard",
         "Captain of Minas Tirith",
-        "Peregrin Took, Guard of the Citadel"
+        "Peregrin Took, Guard of the Citadel",
+        "Húrin the Tall, Warden of the Keys",
+        "Beregond, Guard of the Citadel",
+        "Knight of the White Tower"
       ]
   },
   {
@@ -275,7 +312,13 @@ const listesArmees = [
         "Warrior of Minas Tirith",
         "Knight of Minas Tirith",
         "Citadel Guard",
-        "Gondor Battlecry Trebuchet"
+        "Gondor Battlecry Trebuchet",
+        "Gondor Avenger Bolt Thrower",
+        "Knight of Dol Amroth",
+        "Axeman of Lossarnach",
+        "Clansman of Lamedon",
+        "Blackroot Vale Archer",
+        "Man-At-Arms of Dol Amroth"
       ],
     heros: [
         "Théoden, King of Rohan",
@@ -291,7 +334,21 @@ const listesArmees = [
         "Herald of the Dead",
         "Irolas, Captain of the Guard",
         "Captain of Minas Tirith",
-        "Peregrin Took, Guard of the Citadel"
+        "Peregrin Took, Guard of the Citadel",
+        "Déorwine, Chief of the King's Knights",
+        "Elfhelm, Captain of Rohan",
+        "Húrin the Tall, Warden of the Keys",
+        "Ingold, Warden of the Rammas Echor",
+        "Beregond, Guard of the Citadel",
+        "Prince Imrahil of Dol Amroth",
+        "Captain of Dol Amroth",
+        "Forlong the Fat",
+        "Angbor the Fearless",
+        "Duinhir, Lord of the Blackroot Vale",
+        "Halbarad",
+        "Ranger of the North",
+        "Elladan and Elrohir",
+        "Knight of the White Tower"
       ]
   },
   {
@@ -299,7 +356,9 @@ const listesArmees = [
     guerriers: [
         "Warrior of Minas Tirith",
         "Warrior of Rohan",
-        "Great Eagle"
+        "Great Eagle",
+        "Knight of Dol Amroth",
+        "Man-At-Arms of Dol Amroth"
       ],
     heros: [
         "Aragorn, King Elessar",
@@ -311,18 +370,22 @@ const listesArmees = [
         "Captain of Minas Tirith",
         "Captain of Rohan",
         "Meriadoc Brandybuck, Esquire of Rohan",
-        "Peregrin Took, Guard of the Citadel"
+        "Peregrin Took, Guard of the Citadel",
+        "Beregond, Guard of the Citadel",
+        "Prince Imrahil of Dol Amroth",
+        "Captain of Dol Amroth",
+        "Elladan and Elrohir"
       ]
   },
   {
-    nom: "Numenor (Armies of the Lord of the Rings)",
+    nom: "Númenor (Armies of the Lord of the Rings)",
     guerriers: [
-        "Warrior of Numenor"
+        "Warrior of Númenor"
       ],
     heros: [
         "Elendil, High King of Gondor and Arnor",
-        "Isildur, Prince of Numenor",
-        "Captain of Numenor"
+        "Isildur, Prince of Númenor",
+        "Captain of Númenor"
       ]
   },
   {
@@ -335,11 +398,14 @@ const listesArmees = [
         "Gil-Galad, High King of the Noldor",
         "Elrond, Master of Rivendell",
         "Cirdan of the Grey Havens",
-        "Rivendell Captain"
+        "Rivendell Captain",
+        "Glorfindel, Lord of the West",
+        "Erestor",
+        "Rivendell Stormcaller"
       ]
   },
   {
-    nom: "Rivendell (Armies of the Lord of the Rings)",
+    nom: "Rivendell (Armies of the Lord of the Rings ; Armies of the Hobbit)",
     guerriers: [
         "Rivendell Warrior",
         "Rivendell Knight"
@@ -349,36 +415,47 @@ const listesArmees = [
         "Arwen Undomiel",
         "Lindir of Rivendell",
         "Rivendell Captain",
-        "Bilbo Baggins, Ageing Hobbit"
+        "Bilbo Baggins, Ageing Hobbit",
+        "Glorfindel, Lord of the West",
+        "Elladan and Elrohir",
+        "Erestor",
+        "Rivendell Stormcaller"
       ]
   },
   {
     nom: "The Last Alliance (Armies of the Lord of the Rings)",
     guerriers: [
-        "Warrior of Numenor",
+        "Warrior of Númenor",
         "Rivendell Warrior"
       ],
     heros: [
         "Elendil, High King of Gondor and Arnor",
         "Gil-Galad, High King of the Noldor",
-        "Isildur, Prince of Numenor",
+        "Isildur, Prince of Númenor",
         "Elrond, Master of Rivendell",
-        "Captain of Numenor",
-        "Rivendell Captain"
+        "Captain of Númenor",
+        "Rivendell Captain",
+        "Erestor"
       ]
   },
   {
-    nom: "Lothlorien (Armies of the Lord of the Rings)",
+    nom: "Lothlórien (Armies of the Lord of the Rings)",
     guerriers: [
         "Galadhrim Warrior",
-        "Lothlorien Warrior"
+        "Lothlórien Warrior",
+        "Wood Elf Sentinel",
+        "Guard of the Galadhrim Court",
+        "Galadhrim Knight"
       ],
     heros: [
-        "Galadriel, Lady of Lothlorien",
-        "Celeborn, Lord of Lothlorien",
+        "Galadriel, Lady of Lothlórien",
+        "Celeborn, Lord of Lothlórien",
         "Haldir, Galadhrim Captain",
         "Galadhrim Captain",
-        "Lothlorien Captain"
+        "Lothlórien Captain",
+        "Rúmil, Warden of Caras Galadhon",
+        "Orophin, Galadhrim Captain",
+        "Lothlórien Stormcaller"
       ]
   },
   {
@@ -405,22 +482,40 @@ const listesArmees = [
   {
     nom: "Realms of Men (Armies of the Lord of the Rings)",
     guerriers: [
+        "Knight of Arnor",
+        "Ranger of Arnor",
+        "Warrior of Arnor",
+        "Knight of Dale",
+        "Warrior of Dale",
+        "Axeman of Lossarnach",
+        "Blackroot Vale Archer",
+        "Citadel Guard",
+        "Clansman of Lamedon",
+        "Guard of the Fountain Court",
+        "Knight of Dol Amroth",
+        "Knight of Minas Tirith",
+        "Man-At-Arms of Dol Amroth",
+        "Osgiliath Veteran",
+        "Warrior of Minas Tirith",
+        "Warrior of Númenor",
         "Warrior of Rohan",
         "Rider of Rohan",
         "Rohan Royal Guard",
-        "Warrior of Minas Tirith",
-        "Knight of Minas Tirith",
-        "Citadel Guard",
-        "Guard of the Fountain Court",
-        "Osgiliath Veteran",
-        "Gondor Battlecry Trebuchet",
-        "Warrior of Numenor"
+        "Rohan Outrider"
       ],
     heros: [
         "King of Men",
-        "Captain of Rohan",
+        "Captain of Arnor",
+        "Captain of Dale",
+        "Windlance",
+        "Captain of Dol Amroth",
         "Captain of Minas Tirith",
-        "Captain of Numenor"
+        "Gondor Avenger Bolt Thrower",
+        "Gondor Battlecry Trebuchet",
+        "Knight of the White Tower",
+        "Captain of Númenor",
+        "Captain of Rohan",
+        "King's Huntsman"
       ]
   },
   {
@@ -429,7 +524,11 @@ const listesArmees = [
         "Mordor Orc Warrior",
         "Mordor Warg Rider",
         "Mordor Troll",
-        "Mordor War Catapult"
+        "Mordor War Catapult",
+        "Mordor Siege Bow",
+        "Black Númenórean Knight",
+        "Black Númenórean Warrior",
+        "Orc Tracker"
       ],
       heros: [
         "Sauron, the Dark Lord",
@@ -437,7 +536,9 @@ const listesArmees = [
         "Ringwraith",
         "Mordor Orc Captain",
         "Mordor Troll Chieftain",
-        "Mordor Orc Drummer"
+        "Mordor Orc Drummer",
+        "Mordor Orc Shaman",
+        "Black Númenórean Marshal"
       ]
     },
     {
@@ -467,7 +568,10 @@ const listesArmees = [
         "Gothmog, Lieutenant of Sauron",
         "Guritz, Master of Reserves",
         "Gothmog’s Enforcer",
-        "Morannon Orc Captain"
+        "Morannon Orc Captain",
+        "Mordor Orc Shaman",
+        "Goroth, Captain of the Morannon",
+        "Zagdûsh, Orc Captain"
       ]
     },
     {
@@ -477,7 +581,14 @@ const listesArmees = [
         "Mordor Troll",
         "Mordor War Catapult",
         "Haradrim Warrior",
-        "Easterling Warrior"
+        "Easterling Warrior",
+        "Mordor Siege Bow",
+        "Black Númenórean Knight",
+        "Black Númenórean Warrior",
+        "Black Dragon Warrior",
+        "Haradrim Raider",
+        "Abrakhân Merchant Guard",
+        "Watcher of Kârna"
       ],
       heros: [
         "The Witch-king of Angmar",
@@ -489,7 +600,30 @@ const listesArmees = [
         "Morannon Orc Captain",
         "Haradrim Chieftain",
         "Mahûd Beastmaster Chieftain",
-        "Easterling Captain"
+        "Easterling Captain",
+        "Mordor Orc Shaman",
+        "Black Númenórean Marshal",
+        "Amdûr, Lord of Blades",
+        "Easterling Dragon Knight",
+        "Easterling War Priest",
+        "Easterling Kataphrakt Captain",
+        "Suladân, the Serpent Lord",
+        "Râzâ, Fang of the Serpent",
+        "Hâsharin",
+        "Haradrim Taskmaster",
+        "Khamûl The Easterling",
+        "The Tainted",
+        "The Dwimmerlaik",
+        "The Dark Marshal",
+        "The Shadow Lord",
+        "The Undying",
+        "The Betrayer",
+        "The Knight of Umbar",
+        "Goroth, Captain of the Morannon",
+        "Zagdûsh, Orc Captain",
+        "Great Beast of Gorgoroth",
+        "Haradrim King",
+        "The Golden King of Abrakhân"
       ]
     },
     {
@@ -498,7 +632,9 @@ const listesArmees = [
         "Mordor Orc Warrior",
         "Morannon Orc Warrior",
         "Mordor Troll",
-        "Spectre"
+        "Spectre",
+        "Morgul Stalker",
+        "Orc Tracker"
       ],
       heros: [
         "The Witch-king of Angmar",
@@ -506,14 +642,17 @@ const listesArmees = [
         "Mordor Orc Captain",
         "Morannon Orc Captain",
         "Mordor Orc Taskmaster",
-        "Mordor Orc Drummer"
+        "Mordor Orc Drummer",
+        "Mordor Orc Shaman",
+        "Kardûsh the Firecaller"
       ]
     },
     {
       nom: "Cirith Ungol (Armies of the Lord of the Rings)",
       guerriers: [
         "Mordor Orc Warrior",
-        "Mordor Uruk-hai"
+        "Mordor Uruk-hai",
+        "Orc Tracker"
       ],
       heros: [
         "Shagrat, Captain of Cirith Ungol",
@@ -522,7 +661,8 @@ const listesArmees = [
         "Mordor Uruk-hai Captain",
         "Mordor Orc Taskmaster",
         "Shelob",
-        "Mordor Orc Drummer"
+        "Mordor Orc Drummer",
+        "Mordor Orc Shaman"
       ]
     },
     {
@@ -536,7 +676,8 @@ const listesArmees = [
         "Mordor Troll Chieftain",
         "Ringwraith (on Fell Beast)",
         "Morannon Orc Captain",
-        "Mordor Orc Taskmaster"
+        "Mordor Orc Taskmaster",
+        "Mordor Orc Shaman"
       ]
     },
     {
@@ -546,7 +687,12 @@ const listesArmees = [
         "Wild Man of Dunland",
         "Isengard Orc Warrior",
         "Isengard Warg Rider",
-        "Crebain"
+        "Crebain",
+        "Isengard Troll",
+        "Feral Uruk-hai",
+        "Dunlending Warrior",
+        "Dunlending Horseman",
+        "Dunlending Huscarl"
       ],
       heros: [
         "Saruman",
@@ -554,7 +700,14 @@ const listesArmees = [
         "Isengard Orc Captain",
         "Wild Man Chieftain",
         "Uruk-hai Scout Captain",
-        "Gríma Wormtongue"
+        "Gríma Wormtongue",
+        "Uruk-hai Shaman",
+        "Isengard Orc Shaman",
+        "Vraskû",
+        "Thrydan Wolfsbane",
+        "Gorûlf Ironskin",
+        "Frída Tallspear",
+        "Dunlending Chieftain"
       ]
     },
     {
@@ -566,7 +719,8 @@ const listesArmees = [
         "Lurtz, Uruk-hai Scout Captain",
         "Uglúk, Uruk-hai Scout Captain",
         "Uruk-hai Scout Captain",
-        "Uruk-hai Drummer"
+        "Uruk-hai Drummer",
+        "Mauhúr"
       ]
     },
     {
@@ -581,7 +735,9 @@ const listesArmees = [
         "Snaga, Orc Captain",
         "Uruk-hai Scout Captain",
         "Isengard Orc Captain",
-        "Uruk-hai Drummer"
+        "Uruk-hai Drummer",
+        "Isengard Orc Shaman",
+        "Mauhúr"
       ]
     },
     {
@@ -592,7 +748,8 @@ const listesArmees = [
       ],
       heros: [
         "Sharku, Warg Rider Captain",
-        "Isengard Orc Captain"
+        "Isengard Orc Captain",
+        "Isengard Orc Shaman"
       ]
     },
     {
@@ -600,13 +757,17 @@ const listesArmees = [
       guerriers: [
         "Uruk-hai Warrior",
         "Uruk-hai Berserker",
-        "Uruk-hai Scout"
+        "Uruk-hai Scout",
+        "Isengard Troll",
+        "Feral Uruk-hai"
       ],
       heros: [
         "Saruman",
         "Uruk-hai Captain",
         "Uruk-hai Scout Captain",
-        "Gríma Wormtongue"
+        "Gríma Wormtongue",
+        "Uruk-hai Shaman",
+        "Vraskû"
       ]
     },
     {
@@ -615,10 +776,12 @@ const listesArmees = [
         "Uruk-hai Warrior",
         "Uruk-hai Berserker",
         "Uruk-hai Demolition Team",
-        "Isengard Assault Ballista"
+        "Isengard Assault Ballista",
+        "Isengard Troll"
       ],
       heros: [
-        "Uruk-hai Captain"
+        "Uruk-hai Captain",
+        "Uruk-hai Shaman"
       ]
     },
     {
@@ -653,12 +816,51 @@ const listesArmees = [
       nom: "Depths of Moria (Armies of the Lord of the Rings)",
       guerriers: [
         "Moria Goblin Warrior",
-        "Cave Troll"
+        "Cave Troll",
+        "Moria Goblin Prowler",
+        "Moria Blackshield Drum",
+        "Moria Blackshield Warrior"
       ],
       heros: [
         "The Balrog",
         "Moria Goblin Captain",
-        "Moria Goblin Drum Captain"
+        "Moria Goblin Drum Captain",
+        "Moria Goblin Shaman",
+        "Moria Blackshield Captain",
+        "Moria Blackshield Shaman"
+      ]
+    },
+    {
+      nom: "Harad (Armies of the Lord of the Rings)",
+      guerriers: [
+        "Haradrim Warrior",
+        "Haradrim Raider",
+        "Abrakhân Merchant Guard",
+        "Watcher of Kârna"
+      ],
+      heros: [
+        "Mûmak War Leader",
+        "Haradrim Chieftain",
+        "War Mûmak of Harad",
+        "Haradrim Taskmaster",
+        "The Betrayer",
+        "Haradrim King",
+        "The Golden King of Abrakhân"
+      ]
+    },
+    {
+      nom: "Corsair Fleets (Armies of the Lord of the Rings)",
+      guerriers: [
+        "Corsair of Umbar",
+        "Corsair Ballista",
+        "Corsair Crossbowman",
+        "Corsair Reaver"
+      ],
+      heros: [
+        "Corsair Captain",
+        "Corsair Bo'sun",
+        "Dalamyr, Fleetmaster of Umbar",
+        "Delgamar, Gatemaster of Umbar"
       ]
     },
     {
@@ -715,7 +917,8 @@ const listesArmees = [
             "Dáin Ironfoot, Lord of the Iron Hills",
             "Dwarf King",
             "Iron Hills Captain",
-            "Iron Hills Chariot"
+            "Iron Hills Chariot",
+            "Múrin & Drár"
         ]
     },
     {
@@ -780,7 +983,8 @@ const listesArmees = [
     {
         nom: "Garrison of Dale (Armies of the Hobbit)",
         guerriers: [
-            "Warrior of Dale"
+            "Warrior of Dale",
+            "Knight of Dale"
         ],
         heros: [
             "Girion, Lord of Dale",
@@ -792,7 +996,8 @@ const listesArmees = [
         guerriers: [
             "Erebor Dwarf Warrior",
             "Grim Hammer Warrior",
-            "Warrior of Dale"
+            "Warrior of Dale",
+            "Knight of Dale"
         ],
         heros: [
             "Thrór, King Under the Mountain",
@@ -805,19 +1010,6 @@ const listesArmees = [
             "Grim Hammer Captain",
             "Captain of Dale"
         ]
-    },    {
-        nom: "Rivendell (Armies of the Hobbit)",
-        guerriers: [
-            "Rivendell Warrior",
-            "Rivendell Knight"
-        ],
-        heros: [
-            "Elrond, Master of Rivendell",
-            "Arwen Undómiel",
-            "Lúthir of Rivendell",
-            "Rivendell Captain",
-            "Bilbo Baggins, Ageing Hobbit"
-        ]
     },
     {
         nom: "Halls of Thranduil (Armies of the Hobbit)",
@@ -825,7 +1017,8 @@ const listesArmees = [
             "Mirkwood Elf Warrior",
             "Mirkwood Elf Knight",
             "Palace Guard",
-            "Mirkwood Ranger"
+            "Mirkwood Ranger",
+            "Wood Elf Sentinel"
         ],
         heros: [
             "Thranduil, King of the Woodland Realm",
@@ -1005,7 +1198,8 @@ const listesArmees = [
             "The Necromancer",
             "Nazgûl of Dol Guldur",
             "The Keeper of the Dungeons",
-            "Hunter Orc Captain"
+            "Hunter Orc Captain",
+            "Castellan of Dol Guldur"
         ]
     },
     {
@@ -1099,12 +1293,15 @@ const listesArmees = [
         guerriers: [
             "Warrior of Rohan",
             "Rider of Rohan",
-            "Rohan Royal Guard"
+            "Rohan Royal Guard",
+            "Rohan Outrider"
         ],
         heros: [
             "Théodred, Prince of Rohan",
             "Elfhelm, Captain of Rohan",
-            "Captain of Rohan"
+            "Captain of Rohan",
+            "Grimbold of Grimslade",
+            "King's Huntsman"
         ]
     },
     {
@@ -1112,7 +1309,8 @@ const listesArmees = [
         guerriers: [
             "Rider of Rohan",
             "Rohan Royal Guard",
-            "Woses Warrior"
+            "Woses Warrior",
+            "Rohan Outrider"
         ],
         heros: [
             "Théoden, King of Rohan",
@@ -1131,7 +1329,8 @@ const listesArmees = [
             "Knight of Dol Amroth",
             "Axeman of Lossarnach",
             "Clansman of Lamedon",
-            "Blackroot Vale Archer"
+            "Blackroot Vale Archer",
+            "Man-At-Arms of Dol Amroth"
         ],
         heros: [
             "Prince Imrahil of Dol Amroth",
@@ -1147,7 +1346,8 @@ const listesArmees = [
             "Warrior of Rohan",
             "Rider of Rohan",
             "Knight of Dol Amroth",
-            "Warrior of Minas Tirith"
+            "Warrior of Minas Tirith",
+            "Man-At-Arms of Dol Amroth"
         ],
         heros: [
             "Éomer, Marshal of the Riddermark",
@@ -1211,13 +1411,15 @@ const listesArmees = [
             "Dwarf Ranger",
             "Khazâd Guard",
             "Iron Guard",
-            "Vault Warden Team"
+            "Vault Warden Team",
+            "Dwarf Shieldbearer"
         ],
         heros: [
             "Durin, King of Khazad-dûm",
             "Náin, the Dwarf King",
             "Dwarf King",
-            "Dwarf Captain"
+            "Dwarf Captain",
+            "King's Champion"            
         ]
     },
     {
@@ -1274,7 +1476,10 @@ const listesArmees = [
             "Mordor War Catapult",
             "Mordor Siege Bow",
             "Black Númenórean Warrior",
-            "Black Númenórean Knight"
+            "Black Númenórean Knight",
+            "Black Guard of Barad-Dûr",
+            "Morgul Stalker",
+            "Orc Tracker"
         ],
         heros: [
             "The Witch-king of Angmar",
@@ -1286,7 +1491,23 @@ const listesArmees = [
             "Mordor Troll Chieftain",
             "Mordor Orc Taskmaster",
             "Mordor Uruk-hai Captain",
-            "Black Númenórean Marshal"
+            "Black Númenórean Marshal",
+            "Khamûl The Easterling",
+            "The Tainted",
+            "The Dwimmerlaik",
+            "The Dark Marshal",
+            "The Shadow Lord",
+            "The Undying",
+            "The Betrayer",
+            "The Knight of Umbar",
+            "Goroth, Captain of the Morannon",
+            "Zagdûsh, Orc Captain",
+            "Captain of the Black Guard",
+            "Black Guard Drummer",
+            "Kardûsh the Firecaller",
+            "Great Beast of Gorgoroth",
+            "Razgûsh, War Leader of the North",
+            "Muzgûr, Orc Shaman"
         ]
     },
     {
@@ -1312,13 +1533,21 @@ const listesArmees = [
             "Cave Troll",
             "Bat Swarm",
             "Mirkwood Hunting Spider",
-            "Fell Warg"
+            "Fell Warg",
+            "Moria Blackshield Drum",
+            "Moria Blackshield Warrior",
+            "Warg Marauder"
         ],
         heros: [
             "Durbûrz, Goblin-king of Moria",
             "Drûzhag the Beastcaller",
             "Moria Goblin Captain",
-            "The Watcher in the Water"
+            "The Watcher in the Water",
+            "Grôblog",
+            "Ashrâk",
+            "Moria Blackshield Captain",
+            "Moria Blackshield Shaman",
+            "Dweller in the Dark"
         ]
     },
     {
@@ -1346,7 +1575,9 @@ const listesArmees = [
             "Angmar Orc Captain",
             "Fráechar, Vassal of the Witch-king",
             "Captain of Carn Dûm",
-            "Shade"
+            "Shade",
+            "The Tainted",
+            "The Dwimmerlaik"
         ]
     },
     {
@@ -1398,7 +1629,8 @@ const listesArmees = [
             "Warrior of Carn Dûm",
             "Angmar Orc Warrior",
             "Angmar Warg Rider",
-            "Hill Troll"
+            "Hill Troll",
+            "Orc Tracker"
         ],
         heros: [
             "Alatar, Warrior of Carn Dûm",
@@ -1419,7 +1651,8 @@ const listesArmees = [
             "Easterling Captain",
             "Easterling Kataphrakt Captain",
             "Easterling War Priest",
-            "Easterling Dragon Cult Acolyte"
+            "Easterling Dragon Cult Acolyte",
+            "Khamûl The Easterling"
         ]
     },
     {
@@ -1455,7 +1688,9 @@ const listesArmees = [
             "Haradrim Chieftain",
             "Haradrim Taskmaster",
             "Mahûd Beastmaster Chieftain",
-            "War Mûmak of Harad"
+            "War Mûmak of Harad",
+            "The Betrayer",
+            "Haradrim King"
         ]
     },
     {
@@ -1464,15 +1699,17 @@ const listesArmees = [
             "Haradrim Warrior",
             "Haradrim Raider",
             "Corsair of Umbar",
-            "Black Númenórean Warrior"
+            "Black Númenórean Warrior",
+            "Corsair Bowman",
+            "Corsair Reaver"
         ],
         heros: [
-            "Dûlamyr, Fleetmaster of Umbar",
+            "Dalamyr, Fleetmaster of Umbar",
             "Delgamar, Gatemaster of Umbar",
             "Haradrim Chieftain",
             "Hâsharin",
             "Corsair Captain",
-            "Corsair Bowman"
+            "The Knight of Umbar"
         ]
     },
     {
@@ -1488,12 +1725,21 @@ const listesArmees = [
             "Dragon Cult Acolyte",
             "War Drake of Rhûn",
             "Corsair of Umbar",
-            "Black Númenórean Warrior"
+            "Black Númenórean Warrior",
+            "Abrakhân Merchant Guard",
+            "Watcher of Kârna",
+            "Mahûd Warrior",
+            "Mahûd Raider",
+            "Half Troll",
+            "Khandish Warrior",
+            "Khandish Horseman",
+            "Khandish Charioteer",
+            "Corsair Reaver"
         ],
         heros: [
             "Mûmak War Leader",
             "Suladân, the Serpent Lord",
-            "Dûlamyr, Fleetmaster of Umbar",
+            "Dalamyr, Fleetmaster of Umbar",
             "Amdûr, Lord of Blades",
             "Delgamar, Gatemaster of Umbar",
             "Râzâ, Fang of the Serpent",
@@ -1506,11 +1752,20 @@ const listesArmees = [
             "Easterling War Priest",
             "Dragon Cult Acolyte",
             "Hâsharin",
-            "Corsair Captain"
+            "Corsair Captain",
+            "Khamûl The Easterling",
+            "The Betrayer",
+            "The Knight of Umbar",
+            "Haradrim King",
+            "The Golden King of Abrakhân",
+            "Mahûd King",
+            "Mahûd Tribesmaster",
+            "Khandish King",
+            "Khandish Chieftain"
         ]
     },
     {
-        nom: "Fell Beings of Mirkwood (Legacies of Middle-Earth)",
+        nom: "Fell Beings of Mirkwood (Legacies of Middle-Earth - Evil)",
         guerriers: [
             "Mirkwood Orc Warrior",
             "Mirkwood Warg Rider",
@@ -1521,14 +1776,14 @@ const listesArmees = [
             "Fell Warg"
         ],
         heros: [
-            "Razgûsh, War Leader of the Hunt",
+            "Razgûsh, War Leader of the North",
             "The Spider Queen",
             "Mirkwood Orc Captain",
             "Mirkwood Orc Taskmaster"
         ]
     },
     {
-        nom: "Assault on Lothlórien (Legacies of Middle-Earth)",
+        nom: "Assault on Lothlórien (Legacies of Middle-Earth - Evil)",
         guerriers: [
             "Mordor Orc Warrior",
             "Mordor Warg Rider",
@@ -1541,7 +1796,7 @@ const listesArmees = [
             "Bat Swarm"
         ],
         heros: [
-            "Muzgûr, Orc Bolrag",
+            "Muzgûr, Orc Shaman",
             "Drûzhag the Beastcaller",
             "Ashrâk",
             "Mordor Orc Captain",
@@ -1551,7 +1806,7 @@ const listesArmees = [
         ]
     },
     {
-        nom: "Army of Dunland (Legacies of Middle-Earth)",
+        nom: "Army of Dunland (Legacies of Middle-Earth - Evil)",
         guerriers: [
             "Dunlending Warrior",
             "Dunlending Huscarl",
@@ -1561,14 +1816,14 @@ const listesArmees = [
         ],
         heros: [
             "Thrydan Wolfsbane",
-            "Gorulf Ironskin",
-            "Fréa Tallbeard",
+            "Gorûlf Ironskin",
+            "Frída Tallspear",
             "The Wild Man Chieftain",
             "Dunlending Chieftain"
         ]
     },
     {
-        nom: "Variags of Khand (Legacies of Middle-Earth)",
+        nom: "Variags of Khand (Legacies of Middle-Earth - Evil)",
         guerriers: [
             "Khandish Warrior",
             "Khandish Horseman",
@@ -1580,19 +1835,19 @@ const listesArmees = [
         ]
     },
     {
-        nom: "Far Harad (Legacies of Middle-Earth)",
+        nom: "Far Harad (Legacies of Middle-Earth - Evil)",
         guerriers: [
-            "Mahúd Warrior",
-            "Mahúd Rider",
+            "Mahûd Warrior",
+            "Mahûd Rider",
             "Hill Troll"
         ],
         heros: [
-            "Mahúd King",
-            "Mahúd Tribesman"
+            "Mahûd King",
+            "Mahûd Tribesman"
         ]
     },
     {
-        nom: "Ravagers of the Shire (Legacies of Middle-Earth)",
+        nom: "Ravagers of the Shire (Legacies of Middle-Earth - Evil)",
         guerriers: [
             "Mirkwood Orc Warrior",
             "Mirkwood Warg Rider",
@@ -1605,7 +1860,7 @@ const listesArmees = [
         ]
     },
     {
-        nom: "The Spider Queen's Brood (Legacies of Middle-Earth)",
+        nom: "The Spider Queen's Brood (Legacies of Middle-Earth - Evil)",
         guerriers: [
             "Mirkwood Giant Spider",
             "Mirkwood Hunting Spider",
@@ -1617,7 +1872,7 @@ const listesArmees = [
         ]
     },
     {
-        nom: "Battle of Greenfields",
+        nom: "Battle of Greenfields (Legacies of Middle-Earth - Good)",
         guerriers: [
             "Hobbit Militia",
             "Hobbit Archer",
@@ -1629,7 +1884,7 @@ const listesArmees = [
         ]
     },
     {
-        nom: "Fields of Celebrant",
+        nom: "Fields of Celebrant (Legacies of Middle-Earth - Good)",
         guerriers: [
             "Rider of Rohan",
             "Bow of Corl",
@@ -1639,12 +1894,12 @@ const listesArmees = [
         heros: [
             "Eorl the Young",
             "King of Men",
-            "Captain of Rohan with Horse",
+            "Captain of Rohan",
             "Captain of Minas Tirith"
         ]
     },
     {
-        nom: "Reclamation of Moria",
+        nom: "Reclamation of Moria (Legacies of Middle-Earth - Good)",
         guerriers: [
             "Dwarf Warrior",
             "Dwarf Ranger",
@@ -1652,18 +1907,18 @@ const listesArmees = [
             "Iron Guard"
         ],
         heros: [
-            "Balin the Dwarf, King of Khazad-dûm",
+            "Balin the Dwarf, King of Moria",
             "Dwarf King",
             "Flói Stonehand",
-            "Oin the Dwarf, Champion of Erebor",
+            "Ori the Dwarf, Champion of Erebor",
             "Óin the Dwarf, Champion of Erebor",
             "Dwarf Captain",
             "King's Champion",
-            "Dwarf Ballistaeer"
+            "Dwarf Shieldbearer"
         ]
     },
     {
-        nom: "Expedition to the East",
+        nom: "Expedition to the East (Legacies of Middle-Earth - Good)",
         guerriers: [
             "Dwarf Warrior",
             "Dwarf Ranger",
@@ -1672,8 +1927,8 @@ const listesArmees = [
             "Ranger of Gondor"
         ],
         heros: [
-            "Mûmakan & Dûrin",
-            "Círdan, Lieutenant of Amon Barad",
+            "Múrin & Drár",
+            "Cirion, Lieutenant of Amon Barad",
             "Captain of Minas Tirith"
         ]
     }

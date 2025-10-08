@@ -2,6 +2,10 @@ let selectedProfiles = [];
 const filtersDiv = document.getElementById('filters');
 const resultsDiv = document.getElementById('results');
 
+function normalize(str) {
+  return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+}
+
 // Récupère tous les noms de profils possibles
 function getAllProfiles() {
   const profiles = new Set();
@@ -43,12 +47,12 @@ function createFilterBox(profileName = null) {
   }
 
   input.addEventListener('input', () => {
-    const query = input.value.toLowerCase();
+    const query = normalize(input.value);
     suggestions.innerHTML = '';
     if (query.length < 2) return;
 
     const matches = allProfiles.filter(name =>
-      name.toLowerCase().includes(query) && !selectedProfiles.includes(name)
+      normalize(name).includes(query) && !selectedProfiles.includes(name)
     );
 
     matches.forEach(match => {
